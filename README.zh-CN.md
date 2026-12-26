@@ -6,6 +6,12 @@
 
 **tornadocash.vip 由社区成员独立运营，与 Tornado Cash 协议、DAO 及开发团队无隶属关系。** 这里仅发布使用文档。
 
+## 快速查询
+
+**[查交易回执](https://tornadocash.vip/tools/)　·　[看 TORN 流向](https://tornadocash.vip/monitor/#torn-flow)　·　[查治理提案](https://tornadocash.vip/governance/)**
+
+[为什么 10 TORN 转两次，统计会显示 20 TORN？](TORN.md#zh) 通过一个例子看懂转账量、地址数和净变化。
+
 ## 按问题找入口
 
 | 我想了解 | 打开页面 | 重点看什么 |

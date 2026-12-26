@@ -1,8 +1,12 @@
-# Tornado Cash · Community Guide
+# Tornado Cash Guide · TORN Tracker & DAO Governance
 
 **[简体中文指南](README.zh-CN.md)** · [Website](https://tornadocash.vip/) · [Telegram Mini App](https://t.me/SBWBOT) · [Community](https://t.me/TornClub)
 
-Which governance proposals are open? Why does a dashboard show stale data? Where can you check a public transaction without connecting a wallet?
+**[Look up a transaction](https://tornadocash.vip/tools/) · [Track TORN transfers](https://tornadocash.vip/monitor/#torn-flow) · [Check a proposal](https://tornadocash.vip/governance/)**
+
+Explore public data without connecting a wallet. [Why can 10 TORN show up as 20 TORN of volume?](TORN.md) Follow two transfers to see how the dashboard counts activity.
+
+中文入口　[龙卷风混币器原理与风险](https://tornadocash.vip/zh/tornado-cash/) · [TORN 流向解读](TORN.md#zh) · [交易等待排查](troubleshooting.md#zh)
 
 This guide covers the read-only tools on **tornadocash.vip**, an independently operated community interface. It is unaffiliated with the Tornado Cash protocol, DAO and development team. This repository contains documentation only.
 
