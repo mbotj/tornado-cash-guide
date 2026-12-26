@@ -1,5 +1,7 @@
 # Tornado Cash 中文指南｜龙卷风混币器与链上数据查询
 
+[English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tornado Cash 链上数据怎么看](https://tornadocash.vip/guides/zh/)
+
 [English](README.md) · [访问网站](https://tornadocash.vip/) · [Telegram 机器人](https://t.me/SBWBOT) · [社区群](https://t.me/TornClub)
 
 中文用户常用「龙卷风混币器」指代 Tornado Cash。初次了解这个名称，可以先读[原理与风险说明](https://tornadocash.vip/zh/tornado-cash/)。如果你想查一笔公开交易、跟踪治理提案，或判断页面上的数据是否过期，可以直接从下表进入。
