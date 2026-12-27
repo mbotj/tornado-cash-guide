@@ -1,5 +1,7 @@
 # Tornado Cash 中文指南｜龙卷风混币器与链上数据查询
 
+[Tornado Cash 链上数据怎么看](data-guide/README.zh.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tornado Cash 链上数据怎么看](https://tornadocash.vip/guides/zh/)
 
 [English](README.md) · [访问网站](https://tornadocash.vip/) · [Telegram 机器人](https://t.me/SBWBOT) · [社区群](https://t.me/TornClub)

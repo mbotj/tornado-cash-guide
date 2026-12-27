@@ -1,5 +1,7 @@
 # Cómo leer los datos de Tornado Cash
 
+[Cómo leer los datos de Tornado Cash](data-guide/README.es.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md)
 
 Consulta recibos, volumen de transferencias de TORN y votaciones de la DAO sin conectar tu cartera.

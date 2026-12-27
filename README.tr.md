@@ -1,5 +1,7 @@
 # Tornado Cash verileri nasıl okunur?
 
+[Tornado Cash verileri nasıl okunur?](data-guide/README.tr.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md)
 
 Cüzdan bağlamadan işlem makbuzlarını, TORN transfer hacmini ve DAO oylamalarını inceleyin.

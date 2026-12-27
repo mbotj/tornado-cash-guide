@@ -1,5 +1,7 @@
 # Tornado Cash Guide · TORN Tracker & DAO Governance
 
+[Tornado Cash data guide](data-guide/README.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tornado Cash data guide](https://tornadocash.vip/guides/en/)
 
 **[简体中文指南](README.zh-CN.md)** · [Website](https://tornadocash.vip/) · [Telegram Mini App](https://t.me/SBWBOT) · [Community](https://t.me/TornClub)

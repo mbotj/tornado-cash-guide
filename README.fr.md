@@ -1,5 +1,7 @@
 # Comprendre les données de Tornado Cash
 
+[Comprendre les données de Tornado Cash](data-guide/README.fr.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md)
 
 Consultez les reçus, le volume des transferts de TORN et les votes de la DAO sans connecter de portefeuille.

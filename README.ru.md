@@ -1,5 +1,7 @@
 # Как читать данные Tornado Cash
 
+[Как читать данные Tornado Cash](data-guide/README.ru.md)
+
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md)
 
 Проверяйте квитанции транзакций, объём переводов TORN и итоги голосований DAO без подключения кошелька.
