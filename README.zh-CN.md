@@ -6,7 +6,23 @@
 
 中文用户常用「龙卷风混币器」指代 Tornado Cash。初次了解这个名称，可以先读[原理与风险说明](https://tornadocash.vip/zh/tornado-cash/)。如果你想查一笔公开交易、跟踪治理提案，或判断页面上的数据是否过期，可以直接从下表进入。
 
-**tornadocash.vip 由社区成员独立运营，与 Tornado Cash 协议、DAO 及开发团队无隶属关系。** 这里仅发布使用文档。
+**tornadocash.vip 由社区成员独立运营，属于非官方网站，与 Tornado Cash 协议、DAO 及开发团队无隶属关系。** 这里仅发布使用文档。
+
+## Tornado Cash 数据中心
+
+查看公开数据无需连接钱包。
+
+- 从[我的看板](https://tornadocash.vip/center/zh/dashboard/)选择想看的内容。初次使用可先在[模拟体验](https://tornadocash.vip/center/zh/demo/)中熟悉示例数据。
+- 对照同一时段的[TORN 行情](https://tornadocash.vip/center/zh/price/)和[多链历史数据](https://tornadocash.vip/center/zh/history/)，仅凭价格变化无法判断链上活动增减的原因。
+- 在[治理追踪](https://tornadocash.vip/center/zh/governance/)核对提案编号，再通过[投票日历](https://tornadocash.vip/center/zh/calendar/)添加截止日期。若投票延期，记得手动更新日历。
+- 在[社区动态](https://tornadocash.vip/center/zh/news/)查看公告。遇到数据长时间不变，可到[服务状态](https://tornadocash.vip/center/zh/status/)查看数据源延迟和恢复记录。
+- 在[域名核对](https://tornadocash.vip/center/zh/security/)中只输入公开域名。查阅[合约目录](https://tornadocash.vip/center/zh/contracts/)时同时核对网络和完整地址。匹配结果无法保证操作安全。
+
+### 如何读懂报告
+
+打开[协议报告](https://tornadocash.vip/center/zh/reports/)，先看起止时间。日、周、月对应约 1 天、7 天、30 天的滚动窗口。部分数据可能只覆盖较短时段，缺失值表示结果未知。
+
+举例来说，累计存款笔数从 1,200 增至 1,218，期间增加了 18 笔。同一个人可能操作多次。这些数字涵盖不同入口的协议活动，提款笔数含估算，无法据此推算本站用户数。
 
 ## 快速查询
 

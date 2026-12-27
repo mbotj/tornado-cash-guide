@@ -6,6 +6,22 @@ Cüzdan bağlamadan işlem makbuzlarını, TORN transfer hacmini ve DAO oylamala
 
 **[Tornado Cash verileri nasıl okunur? ↗](https://tornadocash.vip/guides/tr/)** · [Telegram](https://t.me/SBWBOT) · [@duyuesheng](https://t.me/duyuesheng)
 
+## Tornado Cash veri merkezi
+
+Bu bağımsız topluluk rehberi resmî değildir. Herkese açık verileri cüzdan bağlamadan inceleyebilirsiniz.
+
+- [Panelim](https://tornadocash.vip/center/tr/dashboard/) bölümünde görmek istediğiniz başlıkları seçin. Örnek verilerle denemek için [Deneme modu](https://tornadocash.vip/center/tr/demo/) bölümünü açın.
+- [TORN fiyatı](https://tornadocash.vip/center/tr/price/) ve [Ağ geçmişi](https://tornadocash.vip/center/tr/history/) bölümlerinde aynı tarihleri karşılaştırın. Fiyat değişimi tek başına etkinlikteki değişimi açıklamaz.
+- [Teklif takibi](https://tornadocash.vip/center/tr/governance/) sayfasında teklif numarasını kontrol edin. [Oylama takvimi](https://tornadocash.vip/center/tr/calendar/) bölümünden son tarihi kaydedin. Süre uzatılırsa takvim kaydını güncelleyin.
+- Duyurular için [Topluluk haberleri](https://tornadocash.vip/center/tr/news/) bölümüne bakın. Veriler eski görünüyorsa [Hizmet durumu](https://tornadocash.vip/center/tr/status/) sayfasında gecikme ve düzelme zamanlarını kontrol edin.
+- [Alan adı kontrolü](https://tornadocash.vip/center/tr/security/) bölümüne yalnızca herkese açık alan adını girin. [Sözleşme dizini](https://tornadocash.vip/center/tr/contracts/) sayfasında ağı ve adresin tamamını karşılaştırın. Eşleşme güvenliği garanti etmez.
+
+### Rakamları yorumlama
+
+[Protokol raporları](https://tornadocash.vip/center/tr/reports/) bölümündeki tarihleri kontrol edin. Dönemler yaklaşık olarak son 1, 7 ve 30 günü kapsar. Kısmi veriler daha kısa bir döneme ait olabilir. Eksik değer, sonucun bilinmediği anlamına gelir.
+
+Örneğin toplam sayaç 1.200’den 1.218’e çıkarsa 18 yatırma işlemi yapılmıştır. Bir kişi birden fazla işlem yapabilir. Rakamlar protokolün farklı arayüzlerindeki etkinliği kapsar ve çekim sayısı tahminleri içerir. Siteyi kaç kişinin kullandığını göstermez.
+
 ## [İşlem sorgulama](https://tornadocash.vip/tools/)
 
 İşlemin yapıldığı ağı seçin. Makbuz yoksa işlem bekliyor olabilir veya yanlış ağı seçmiş olabilirsiniz. Blok numarasını aynı ağın blok gezgininde doğrulayın.

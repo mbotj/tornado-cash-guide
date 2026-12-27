@@ -12,6 +12,22 @@ Explore public data without connecting a wallet. [Why can 10 TORN show up as 20 
 
 This guide covers the read-only tools on **tornadocash.vip**, an independently operated community interface. It is unaffiliated with the Tornado Cash protocol, DAO and development team. This repository contains documentation only.
 
+## Tornado Cash data center
+
+This unofficial guide explains how to compare public data across tools.
+
+- Start with [My dashboard](https://tornadocash.vip/center/en/dashboard/). Use [Practice mode](https://tornadocash.vip/center/en/demo/) to try the controls with sample data.
+- Compare [TORN price](https://tornadocash.vip/center/en/price/) with [Network history](https://tornadocash.vip/center/en/history/) over the same dates. A price change alone cannot explain a change in activity.
+- Check the proposal number in [Governance tracker](https://tornadocash.vip/center/en/governance/) before adding a deadline from [Voting calendar](https://tornadocash.vip/center/en/calendar/). If the vote is extended, update your calendar entry.
+- Look for announcements in [Community news](https://tornadocash.vip/center/en/news/). If a figure seems out of date, check [Service status](https://tornadocash.vip/center/en/status/) for delays and recovery times.
+- Use [Domain check](https://tornadocash.vip/center/en/security/) for the public hostname only. In [Contract directory](https://tornadocash.vip/center/en/contracts/), match both the network and the full address. A match alone cannot guarantee safety.
+
+### How to interpret a report
+
+Open [Protocol reports](https://tornadocash.vip/center/en/reports/) and check the timestamps. The windows cover roughly 1, 7 and 30 days. A partial window may be shorter. A missing value means the result is unknown.
+
+For example, if a cumulative counter rises from 1,200 to 1,218, the change is 18 deposits. One person may make several deposits. The figures cover the protocol across interfaces and include estimated withdrawal counts. They cannot tell you how many people used this website.
+
 ## Find the right page
 
 | What you want to know | Where to look | What to check |

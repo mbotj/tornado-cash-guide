@@ -6,6 +6,22 @@ Consulta recibos, volumen de transferencias de TORN y votaciones de la DAO sin c
 
 **[Cómo leer los datos de Tornado Cash ↗](https://tornadocash.vip/guides/es/)** · [Telegram](https://t.me/SBWBOT) · [@duyuesheng](https://t.me/duyuesheng)
 
+## Centro de datos de Tornado Cash
+
+Esta guía comunitaria es independiente y no oficial. Puedes consultar los datos públicos sin conectar tu cartera.
+
+- En [Mi panel](https://tornadocash.vip/center/es/dashboard/), elige qué ver. Prueba los controles con datos de ejemplo en [Modo de práctica](https://tornadocash.vip/center/es/demo/).
+- Compara [Precio de TORN](https://tornadocash.vip/center/es/price/) con [Historial de redes](https://tornadocash.vip/center/es/history/) en las mismas fechas. El precio por sí solo no explica los cambios de actividad.
+- Comprueba el número en [Seguimiento de propuestas](https://tornadocash.vip/center/es/governance/) antes de guardar la fecha límite desde [Calendario de votaciones](https://tornadocash.vip/center/es/calendar/). Si se amplía el plazo, actualiza la cita.
+- Consulta los avisos en [Noticias de la comunidad](https://tornadocash.vip/center/es/news/). Si las cifras parecen desactualizadas, revisa las demoras y la recuperación en [Estado del servicio](https://tornadocash.vip/center/es/status/).
+- En [Verificar dominio](https://tornadocash.vip/center/es/security/), introduce solo el dominio público. En [Directorio de contratos](https://tornadocash.vip/center/es/contracts/), comprueba la red y la dirección completa. Una coincidencia no garantiza la seguridad.
+
+### Interpretar las cifras
+
+Abre [Informes del protocolo](https://tornadocash.vip/center/es/reports/) y revisa las fechas. Los periodos móviles abarcan aproximadamente 1, 7 y 30 días. Un informe parcial puede cubrir menos tiempo. Si falta un valor, el resultado se desconoce.
+
+Por ejemplo, si el contador acumulado pasa de 1200 a 1218, hubo 18 depósitos. Una persona puede hacer varios. Las cifras abarcan la actividad del protocolo desde distintas interfaces e incluyen estimaciones de retiros. No indican cuántas personas usaron este sitio.
+
 ## [Consultar una transacción](https://tornadocash.vip/tools/)
 
 Elige la red de origen. Si falta el recibo, la transacción podría seguir pendiente o la red podría ser incorrecta. Comprueba el número de bloque en el explorador de esa red.
