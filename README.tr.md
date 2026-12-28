@@ -51,3 +51,9 @@ Oylama bittiğinde teklif numarasını ve son tarihi kontrol edin. Uygulama kayd
 Grafik düz görünüyorsa etkinlik olmadığı sonucuna varmadan önce son güncelleme saatini ve blok yüksekliğini kontrol edin.
 
 > Bağımsız topluluk rehberi. Kurtarma ifadenizi, özel anahtarınızı veya Tornado Note bilginizi asla paylaşmayın.
+
+## İki paneldeki toplamlar neden farklı?
+
+Aynı ağı ve UTC zaman aralığını karşılaştırın. Son 24 saat ile bugünün başlangıcından bu yana geçen süre farklıdır. Son eşitlenen bloğu kontrol edin. Eksik veriyi sıfır saymayın.
+
+[Ağ geçmişi ↗](https://tornadocash.vip/center/tr/history/)

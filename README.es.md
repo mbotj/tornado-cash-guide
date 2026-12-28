@@ -51,3 +51,9 @@ Al cerrar la votación, comprueba el número de propuesta y el plazo. Busca el r
 Si la gráfica se queda plana, comprueba la hora de actualización y la altura de la cadena antes de asumir que no hubo actividad.
 
 > Guía comunitaria independiente. Nunca compartas tu frase de recuperación, clave privada ni Tornado Note.
+
+## ¿Por qué difieren los totales de dos paneles?
+
+Compara la misma red y el mismo intervalo UTC. Las últimas 24 horas no equivalen al día de hoy. Revisa el último bloque sincronizado antes de interpretar un dato ausente como cero.
+
+[Historial por red ↗](https://tornadocash.vip/center/es/history/)

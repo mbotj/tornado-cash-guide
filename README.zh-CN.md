@@ -4,7 +4,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [Tornado Cash 链上数据怎么看](https://tornadocash.vip/guides/zh/)
 
-[English](README.md) · [访问网站](https://tornadocash.vip/) · [Telegram 机器人](https://t.me/SBWBOT) · [社区群](https://t.me/TornClub)
+[English](README.md) · [访问网站](https://tornadocash.vip/) · [Telegram 机器人](https://t.me/SBWBOT) · [通知频道](https://t.me/TornClub) · [交流群组](https://t.me/TornadoCashChinese)
 
 中文用户常用「龙卷风混币器」指代 Tornado Cash。初次了解这个名称，可以先读[原理与风险说明](https://tornadocash.vip/zh/tornado-cash/)。如果你想查一笔公开交易、跟踪治理提案，或判断页面上的数据是否过期，可以直接从下表进入。
 
@@ -64,3 +64,9 @@
 [常见问题](troubleshooting.md#zh) · [功能更新](UPDATES.md) · [关于本站](https://tornadocash.vip/about/) · [商务合作 @duyuesheng](https://t.me/duyuesheng)
 
 GitHub 问题区对所有人公开。反馈文档错误时只需提供页面名称、语言和出错的文字。请勿上传私钥、助记词、Tornado Note、密码或私人客服记录。
+
+## 为什么两个看板的统计数字不同？
+
+先核对网络和 UTC 起止时间。过去 24 小时和今天的统计范围不同。再看数据同步到了哪个区块，缺失的数据不能当作零。
+
+[多链历史数据 ↗](https://tornadocash.vip/center/zh/history/)

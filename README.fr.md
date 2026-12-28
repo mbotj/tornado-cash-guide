@@ -51,3 +51,9 @@ Après le vote, vérifiez le numéro de la proposition et la date limite. Cherch
 Si la courbe reste plate, vérifiez la dernière mise à jour et la hauteur de la chaîne avant de conclure à une absence d’activité.
 
 > Guide communautaire indépendant. Ne partagez jamais votre phrase de récupération, votre clé privée ou votre Tornado Note.
+
+## Pourquoi les totaux de deux tableaux de bord diffèrent-ils ?
+
+Comparez le même réseau et la même période UTC. Les dernières 24 heures diffèrent du jour en cours. Vérifiez le dernier bloc synchronisé avant de conclure à une activité nulle.
+
+[Historique par réseau ↗](https://tornadocash.vip/center/fr/history/)
