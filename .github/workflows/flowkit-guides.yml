@@ -1,0 +1,89 @@
+name: 星轨指南索引
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: flowkit-guides
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.repository_owner == 'mbotj' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - name: 同步公开指南目录
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, re, string, sys, unicodedata
+          from urllib.request import Request, build_opener, HTTPRedirectHandler
+          from urllib.error import HTTPError
+
+          repo = os.environ['GITHUB_REPOSITORY']
+          slug = {
+              'mbotj/MBOTJ-Telegram-Shop-Bot': 'mbotj',
+              'mbotj/krgbot-telegram-bot-guides': 'krgbot',
+              'mbotj/PKABOT': 'pkabot',
+              'mbotj/tornado-cash-guide': 'tornado-cash-guide',
+          }[repo]
+          origin = 'https://yimadui.com'
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, *args):
+                  return None
+          def request(url, headers=None, data=None):
+              req = Request(url, headers=headers or {},
+                            data=json.dumps(data).encode() if data else None,
+                            method='PUT' if data else 'GET')
+              req.add_header('User-Agent', 'FlowKit/1.0')
+              with build_opener(NoRedirect).open(req, timeout=20) as res:
+                  return json.loads(res.read(512000))
+          def label(title):
+              if not isinstance(title, str) or not 1 <= len(title.strip()) <= 160:
+                  raise ValueError('invalid title')
+              return ''.join(' ' if unicodedata.category(c)[0] in 'CZ' else
+                             '&#%d;' % ord(c) if c in string.punctuation else c for c in title)
+          feed = request(origin + '/feeds/' + slug + '.json')
+          if feed['project'] != slug or feed['repo'] != repo or not 1 <= len(feed['entries']) <= 50:
+              raise ValueError('wrong feed')
+          lines = ['# ' + label(feed['name']) + ' · 星轨精选', '']
+          seen = set()
+          for i, row in enumerate(feed['entries']):
+              path = row['path']
+              valid = re.fullmatch('/guide/[a-z0-9-]{1,85}', path) if i else path == '/p/' + slug
+              if not valid or path in seen:
+                  raise ValueError('invalid path')
+              seen.add(path)
+              link = origin + path + '?utm_source=github&utm_medium=referral&utm_campaign=' + slug + '_guides'
+              lines.append('- [' + label(row['title']) + '](' + link + ')')
+          body = ('\n'.join(lines) + '\n').encode()
+          def stamp(content):
+              return b'<!-- flowkit-guides ' + hashlib.sha256(content).hexdigest().encode() + b' -->\n'
+          new = stamp(body) + body
+          if os.getenv('FLOWKIT_PREVIEW') == '1':
+              sys.stdout.buffer.write(new)
+              sys.exit(0)
+          api = 'https://api.github.com/repos/' + repo + '/contents/flowkit/guides.md'
+          headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Content-Type': 'application/json'}
+          change = dict(branch='main', message='docs: 同步星轨公开指南索引',
+                        content=base64.b64encode(new).decode())
+          try:
+              item = request(api + '?ref=main', headers)
+          except HTTPError as e:
+              if e.code != 404:
+                  raise
+          else:
+              prior = base64.b64decode(item['content'])
+              if prior == new:
+                  print('Index already current')
+                  sys.exit(0)
+              if item['type'] != 'file' or prior != stamp(prior.partition(b'\n')[2]) + prior.partition(b'\n')[2]:
+                  raise ValueError('manual changes detected, refusing to overwrite')
+              change['sha'] = item['sha']
+          request(api, headers, change)
+          print('Index updated')
+          PY
