@@ -1,7 +1,8 @@
-<!-- flowkit-guides 7789ef199c63369f1f14390e16e143399bb8012a658cb638bcde4ac0118db9db -->
+<!-- flowkit-guides 44d33ec07c1bf225303012f322de7ba23f34c68d67badb5cc981d1da8f0bc979 -->
 # Tornado Cash 社区数据站 · 星轨精选
 
 - [Tornado Cash 社区数据站](https://yimadui.com/p/tornado-cash-guide?utm_source=github&utm_medium=referral&utm_campaign=tornado-cash-guide_guides)
+- [怎样整理一份可复核的 TORN 治理提案记录？](https://yimadui.com/guide/guide-11-governance-record?utm_source=github&utm_medium=referral&utm_campaign=tornado-cash-guide_guides)
 - [如何通过站点声明确认 Tornado Cash 社区资料的来源？](https://yimadui.com/guide/community-about-guide?utm_source=github&utm_medium=referral&utm_campaign=tornado-cash-guide_guides)
 - [社区帮助中心怎么查？从页面报错找到对应说明](https://yimadui.com/guide/community-help-guide?utm_source=github&utm_medium=referral&utm_campaign=tornado-cash-guide_guides)
 - [只读工具如何查询一笔公开交易的回执？](https://yimadui.com/guide/community-tools-guide?utm_source=github&utm_medium=referral&utm_campaign=tornado-cash-guide_guides)
