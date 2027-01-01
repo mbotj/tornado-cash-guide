@@ -24,16 +24,16 @@
 
 ## 数据中心
 
-- [TORN 行情](https://tornadocash.vip/center/zh/price/) — 查看 TORN 美元报价、24 小时涨跌幅和成交量。按时间范围查看每根 K 线的开盘价、最高价、最低价和收盘价，或下载 CSV 数据。
-- [多链历史数据](https://tornadocash.vip/center/zh/history/) — 按网络和 UTC 日期筛选累计存款与提款笔数。比较不同时间的快照前，先确认两次统计覆盖的网络是否一致。
-- [协议报告](https://tornadocash.vip/center/zh/reports/) — 比较各期的存款笔数与估算提款笔数。查看每份报告的起止时间和网络范围，留意数据不完整的提示。
-- [社区动态](https://tornadocash.vip/center/zh/news/) — 按时间查看治理提案、版本更新和服务异常记录。点击提案编号可查看提案详情。
-- [治理追踪](https://tornadocash.vip/center/zh/governance/) — 按最新治理快照查看投票时间、票数和执行状态。投票通过后仍需核对执行记录。
-- [投票日历](https://tornadocash.vip/center/zh/calendar/) — 将投票截止时间导入本地日历。若投票延期，已下载的日历事项不会自动更新。
-- [域名核验](https://tornadocash.vip/center/zh/security/) — 只核对公开域名，请勿粘贴钱包机密。完全匹配仅表示域名与本独立社区网站一致，不能保证安全。
-- [合约目录](https://tornadocash.vip/center/zh/contracts/) — 在所选网络核对公开地址是否与本站配置一致。源码验证状态需另行前往区块浏览器核实。地址匹配不能替代安全审计。
-- [服务状态](https://tornadocash.vip/center/zh/status/) — 查看各项服务的最近观测时间、最长 30 天的可用率，以及故障开始时间和恢复情况。
+- [TORN 行情](https://tornadocash.vip/center/zh/price/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 查看 TORN 美元报价、24 小时涨跌幅和成交量。按时间范围查看每根 K 线的开盘价、最高价、最低价和收盘价，或下载 CSV 数据。
+- [多链历史数据](https://tornadocash.vip/center/zh/history/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 按网络和 UTC 日期筛选累计存款与提款笔数。比较不同时间的快照前，先确认两次统计覆盖的网络是否一致。
+- [协议报告](https://tornadocash.vip/center/zh/reports/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 比较各期的存款笔数与估算提款笔数。查看每份报告的起止时间和网络范围，留意数据不完整的提示。
+- [社区动态](https://tornadocash.vip/center/zh/news/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 按时间查看治理提案、版本更新和服务异常记录。点击提案编号可查看提案详情。
+- [治理追踪](https://tornadocash.vip/center/zh/governance/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 按最新治理快照查看投票时间、票数和执行状态。投票通过后仍需核对执行记录。
+- [投票日历](https://tornadocash.vip/center/zh/calendar/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 将投票截止时间导入本地日历。若投票延期，已下载的日历事项不会自动更新。
+- [域名核验](https://tornadocash.vip/center/zh/security/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 只核对公开域名，请勿粘贴钱包机密。完全匹配仅表示域名与本独立社区网站一致，不能保证安全。
+- [合约目录](https://tornadocash.vip/center/zh/contracts/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 在所选网络核对公开地址是否与本站配置一致。源码验证状态需另行前往区块浏览器核实。地址匹配不能替代安全审计。
+- [服务状态](https://tornadocash.vip/center/zh/status/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — 查看各项服务的最近观测时间、最长 30 天的可用率，以及故障开始时间和恢复情况。
 
 ---
 
-[Tornado Cash 数据指南｜交易回执、TORN 转账量与 DAO 投票](https://tornadocash.vip/guides/zh/)
+[Tornado Cash 数据指南｜交易回执、TORN 转账量与 DAO 投票](https://tornadocash.vip/guides/zh/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide)

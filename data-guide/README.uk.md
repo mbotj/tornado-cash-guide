@@ -24,16 +24,16 @@
 
 ## Центр даних
 
-- [Курс TORN](https://tornadocash.vip/center/uk/price/) — Перевірте курс TORN у доларах, зміну за добу й обсяг торгів. Виберіть період, щоб переглянути свічки або завантажити дані у форматі CSV.
-- [Історія мереж](https://tornadocash.vip/center/uk/history/) — Виберіть мережу й дати за UTC, щоб побачити загальну кількість внесень і виведень від початку обліку. Перед порівнянням звірте перелік мереж.
-- [Звіти протоколу](https://tornadocash.vip/center/uk/reports/) — Порівняйте кількість внесень та орієнтовну кількість виведень за різні періоди. Перевірте перелік мереж і позначки про неповні дані в кожному звіті.
-- [Новини спільноти](https://tornadocash.vip/center/uk/news/) — Перегляньте за датами пропозиції DAO, оновлення програм і збої сервісів. Щоб дізнатися подробиці, виберіть номер пропозиції.
-- [Пропозиції DAO](https://tornadocash.vip/center/uk/governance/) — Переглядайте строки, голоси та виконання за останніми даними. Схвалення не доводить виконання.
-- [Календар голосувань](https://tornadocash.vip/center/uk/calendar/) — Додайте кінцеву дату голосування до календаря. Якщо голосування подовжать, файл не оновиться автоматично.
-- [Перевірка домену](https://tornadocash.vip/center/uk/security/) — Перевіряйте лише публічний домен. Не вставляйте секрети гаманця. Збіг із доменом незалежного сайту не гарантує безпеки.
-- [Контракти](https://tornadocash.vip/center/uk/contracts/) — Порівняйте публічну адресу з налаштуваннями вибраної мережі. Перевірте код в оглядачі. Збіг не замінює аудит.
-- [Стан сервісів](https://tornadocash.vip/center/uk/status/) — Перевірте час останнього спостереження за кожним сервісом, доступність за період до 30 днів і перелік збоїв, які ще не усунено.
+- [Курс TORN](https://tornadocash.vip/center/uk/price/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Перевірте курс TORN у доларах, зміну за добу й обсяг торгів. Виберіть період, щоб переглянути свічки або завантажити дані у форматі CSV.
+- [Історія мереж](https://tornadocash.vip/center/uk/history/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Виберіть мережу й дати за UTC, щоб побачити загальну кількість внесень і виведень від початку обліку. Перед порівнянням звірте перелік мереж.
+- [Звіти протоколу](https://tornadocash.vip/center/uk/reports/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Порівняйте кількість внесень та орієнтовну кількість виведень за різні періоди. Перевірте перелік мереж і позначки про неповні дані в кожному звіті.
+- [Новини спільноти](https://tornadocash.vip/center/uk/news/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Перегляньте за датами пропозиції DAO, оновлення програм і збої сервісів. Щоб дізнатися подробиці, виберіть номер пропозиції.
+- [Пропозиції DAO](https://tornadocash.vip/center/uk/governance/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Переглядайте строки, голоси та виконання за останніми даними. Схвалення не доводить виконання.
+- [Календар голосувань](https://tornadocash.vip/center/uk/calendar/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Додайте кінцеву дату голосування до календаря. Якщо голосування подовжать, файл не оновиться автоматично.
+- [Перевірка домену](https://tornadocash.vip/center/uk/security/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Перевіряйте лише публічний домен. Не вставляйте секрети гаманця. Збіг із доменом незалежного сайту не гарантує безпеки.
+- [Контракти](https://tornadocash.vip/center/uk/contracts/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Порівняйте публічну адресу з налаштуваннями вибраної мережі. Перевірте код в оглядачі. Збіг не замінює аудит.
+- [Стан сервісів](https://tornadocash.vip/center/uk/status/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Перевірте час останнього спостереження за кожним сервісом, доступність за період до 30 днів і перелік збоїв, які ще не усунено.
 
 ---
 
-[Tornado Cash · Транзакції, перекази TORN і голосування DAO](https://tornadocash.vip/guides/uk/)
+[Tornado Cash · Транзакції, перекази TORN і голосування DAO](https://tornadocash.vip/guides/uk/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide)

@@ -5,8 +5,8 @@
 ## Missing receipt
 
 1. Check the network shown in the original wallet activity. A transaction hash alone does not tell the lookup tool which network to query.
-2. On [Tools](https://tornadocash.vip/tools/), select that network. Only use a **public transaction hash** copied from transaction history. Never paste a private key. Some secrets and transaction hashes look alike.
-3. Compare the result with the public explorer for that network. If both have no receipt, the result is still unresolved. If only one source is behind, check [Diagnostics](https://tornadocash.vip/diagnostics/) and retry the lookup later.
+2. On [Tools](https://tornadocash.vip/tools/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide), select that network. Only use a **public transaction hash** copied from transaction history. Never paste a private key. Some secrets and transaction hashes look alike.
+3. Compare the result with the public explorer for that network. If both have no receipt, the result is still unresolved. If only one source is behind, check [Diagnostics](https://tornadocash.vip/diagnostics/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) and retry the lookup later.
 
 ## One dashboard is out of date
 
@@ -22,8 +22,8 @@ Choose the language again via `/start`, close the previous Mini App and open it 
 ### 交易一直等待，查不到回执
 
 1. 在钱包的交易历史里确认原始网络。不同网络的查询结果可能不同。
-2. 打开[交易查询](https://tornadocash.vip/tools/)，选择对应网络。只使用从交易记录复制的**公开交易哈希**。部分私钥与交易哈希外观相似，切勿从密钥备份里复制内容。
-3. 对照该网络的区块浏览器。如果两边都没有回执，暂时无法确定结果。如果只有一边落后，先看[故障自检](https://tornadocash.vip/diagnostics/)，稍后再查询。
+2. 打开[交易查询](https://tornadocash.vip/tools/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide)，选择对应网络。只使用从交易记录复制的**公开交易哈希**。部分私钥与交易哈希外观相似，切勿从密钥备份里复制内容。
+3. 对照该网络的区块浏览器。如果两边都没有回执，暂时无法确定结果。如果只有一边落后，先看[故障自检](https://tornadocash.vip/diagnostics/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide)，稍后再查询。
 
 ### 为什么治理显示最新，资金池却显示过期？
 

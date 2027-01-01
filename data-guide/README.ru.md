@@ -24,16 +24,16 @@
 
 ## Центр данных
 
-- [Курс TORN](https://tornadocash.vip/center/ru/price/) — Проверьте курс TORN в долларах, изменение за сутки и объём торгов. Выберите период, чтобы изучить свечи или скачать данные в формате CSV.
-- [История по сетям](https://tornadocash.vip/center/ru/history/) — Выберите сеть и даты по UTC, чтобы увидеть накопленное число вводов и выводов. Перед сравнением проверьте, какие сети учтены в каждом снимке.
-- [Отчёты протокола](https://tornadocash.vip/center/ru/reports/) — Сравните число вводов и оценку числа выводов за разные периоды. Проверьте список сетей и отметки о неполных данных в каждом отчёте.
-- [Новости](https://tornadocash.vip/center/ru/news/) — Просмотрите по датам предложения DAO, выпуски ПО и сбои сервисов. Перейдите по номеру предложения, чтобы узнать подробности.
-- [Предложения DAO](https://tornadocash.vip/center/ru/governance/) — Смотрите сроки, голоса и статус исполнения по последним данным. Одобрение не доказывает исполнение.
-- [Календарь голосований](https://tornadocash.vip/center/ru/calendar/) — Импортируйте срок голосования в календарь. При продлении голосования файл не обновится автоматически.
-- [Проверка домена](https://tornadocash.vip/center/ru/security/) — Проверяйте только публичный домен. Не вводите секреты кошелька. Совпадение с доменом независимого сайта не гарантирует безопасность.
-- [Контракты](https://tornadocash.vip/center/ru/contracts/) — Сравните публичный адрес с настройками выбранной сети. Проверьте код в обозревателе. Совпадение не заменяет аудит.
-- [Статус сервисов](https://tornadocash.vip/center/ru/status/) — Посмотрите время последней проверки каждого сервиса, доступность за период до 30 дней и список ещё не устранённых сбоев.
+- [Курс TORN](https://tornadocash.vip/center/ru/price/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Проверьте курс TORN в долларах, изменение за сутки и объём торгов. Выберите период, чтобы изучить свечи или скачать данные в формате CSV.
+- [История по сетям](https://tornadocash.vip/center/ru/history/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Выберите сеть и даты по UTC, чтобы увидеть накопленное число вводов и выводов. Перед сравнением проверьте, какие сети учтены в каждом снимке.
+- [Отчёты протокола](https://tornadocash.vip/center/ru/reports/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Сравните число вводов и оценку числа выводов за разные периоды. Проверьте список сетей и отметки о неполных данных в каждом отчёте.
+- [Новости](https://tornadocash.vip/center/ru/news/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Просмотрите по датам предложения DAO, выпуски ПО и сбои сервисов. Перейдите по номеру предложения, чтобы узнать подробности.
+- [Предложения DAO](https://tornadocash.vip/center/ru/governance/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Смотрите сроки, голоса и статус исполнения по последним данным. Одобрение не доказывает исполнение.
+- [Календарь голосований](https://tornadocash.vip/center/ru/calendar/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Импортируйте срок голосования в календарь. При продлении голосования файл не обновится автоматически.
+- [Проверка домена](https://tornadocash.vip/center/ru/security/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Проверяйте только публичный домен. Не вводите секреты кошелька. Совпадение с доменом независимого сайта не гарантирует безопасность.
+- [Контракты](https://tornadocash.vip/center/ru/contracts/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Сравните публичный адрес с настройками выбранной сети. Проверьте код в обозревателе. Совпадение не заменяет аудит.
+- [Статус сервисов](https://tornadocash.vip/center/ru/status/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide) — Посмотрите время последней проверки каждого сервиса, доступность за период до 30 дней и список ещё не устранённых сбоев.
 
 ---
 
-[Tornado Cash · Транзакции, переводы TORN и голосования DAO](https://tornadocash.vip/guides/ru/)
+[Tornado Cash · Транзакции, переводы TORN и голосования DAO](https://tornadocash.vip/guides/ru/?utm_source=github&utm_medium=referral&utm_campaign=tornado_guide)
